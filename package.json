@@ -1,0 +1,24 @@
+{
+  "name": "pruebas-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test:cucumber": "cucumber-js --require-module ts-node/register --require tests/steps/**/*.ts tests/features/**/*.feature"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@cucumber/pretty-formatter": "^2.1.0",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.1",
+    "cucumber-html-reporter": "^7.2.0",
+    "dotenv": "^17.2.2",
+    "playwright": "^1.55.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
